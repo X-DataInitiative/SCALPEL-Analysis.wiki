@@ -290,7 +290,7 @@ for plot in registry:
 
 
 
-![png](resources/cohort/resources/output_22_4.png)
+![png](resources/cohort/output_22_4.png)
 
 
 
