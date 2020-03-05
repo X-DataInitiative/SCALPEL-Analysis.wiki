@@ -198,7 +198,7 @@ print('Number of subjects in Fractures Cohort is {}'.format(fractures.subjects.c
     Number of subjects in Fractures Cohort is 157043
 
 
-### Play with Cohorts
+## 4. Play with Cohorts
 
 In the following line we want to exclude from our fractures `Cohort` subjects that are exposed in our study. We will thus use the difference.
 
@@ -245,7 +245,7 @@ print('Number of subjects in Fractures Cohort with Exposed subjects is {}'.forma
 
 We can verify that 47553 + 109490 = 157043. 
 
-### Plot stats with Cohorts
+## 5. Plot stats with Cohorts
 
 Data scientist like to explore with descriptive and visual stats. SCALPEL-Analysis already implement a variety of stats in the [stats package](https://github.com/X-DataInitiative/SCALPEL-Analysis/tree/develop/scalpel/stats). The stats range from: subjects stats such as distribution per age bucket and gender, to duration stats that allows to see the distribution of `Event` duration. You can fully explore the available library by clicking on the link. 
 
@@ -297,7 +297,7 @@ for plot in registry:
 ![png](resources/cohort/output_22_5.png)
 
 
-## Fined grained access to Spark DataFrames
+## 6\. Fined grained access to Spark DataFrames
 
 You may have already asked your self the question: what if my analysis needs something that SCALPEL-Analysis does not implement? Well, in that case, you can easily switch to the beloved Spark DataFrames to do whatever complex analysis came up through your mind, and go back to the `Cohort` at the end.
 
